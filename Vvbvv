@@ -1,0 +1,3 @@
+git remote add origin git@github.com:Kigfcvc4245/fuzzy-octo-couscous.git
+git branch -M main
+git push -u origin main
